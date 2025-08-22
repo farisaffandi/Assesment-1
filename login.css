@@ -1,0 +1,96 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+main{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    flex-wrap: wrap;
+    margin-left: 50%;
+    margin-top: 30%;
+    flex-direction: column;
+  }
+  
+  main article {
+    margin: 0px 10px;
+    padding: 20px;
+    flex-basis: 75%;
+    background-color: #ffffff;
+    border-radius: 10px;
+    font-weight: bold ;
+  }
+
+  legend h2 {
+    font-size: 45px;
+    font-style: italic;
+  }
+
+  .login {
+    /* background-color: #fff; */
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 1px;
+    width: 50%;
+    height: 25%;
+  }
+
+  .login main article {
+    padding: 20px;
+    border-radius: 10px;
+    /* border: 2px solid #ccc; */
+  }
+
+  .form-control {
+    width: 450px;
+    height: 40px;
+    margin-bottom: 10px;
+    border: 1.5px solid black;
+    border-radius: 5px;
+  }
+
+  .form-control:focus {
+    background-color: #eeeeee;
+    outline-color: #0078AA;
+  }
+
+  /* textarea {
+    border: 1px solid black;
+  } */
+
+.from-desc {
+  width: 350px;
+}
+
+.from-desc:focus {
+  background-color: #eeeeee;
+    outline-color: #0078AA;
+}
+
+
+
+  .btn {
+    height: 40px;
+    width: 100px;
+    font-weight: bold;
+    border-radius: 15px;
+    border: none;
+  }
+  
+  .btn-primary {
+    background-color: #2e7d32;
+    color: white;
+  }
+  
+  .btn-primary:active {
+    background-color: violet;
+  }
+  
+  .float-end {
+    float: right;
+  }
